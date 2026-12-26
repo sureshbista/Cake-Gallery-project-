@@ -1,0 +1,2 @@
+// Local browser storage for demo cart, wishlist, product and sample order data only.
+window.CakeGalleryStorage={get(key,fallback=[]){try{return JSON.parse(localStorage.getItem(key))??fallback}catch(error){console.warn('Local storage could not be read.',error);return fallback}},set(key,value){try{localStorage.setItem(key,JSON.stringify(value));return true}catch(error){console.warn('Local storage is unavailable.',error);return false}},remove(key){try{localStorage.removeItem(key)}catch(error){console.warn('Local storage is unavailable.',error)}}};

@@ -1,0 +1,1 @@
+document.addEventListener('DOMContentLoaded',()=>{const form=document.querySelector('#wholesale-form form');if(!form)return;const quantity=form.querySelector('[name=quantity]');if(quantity){quantity.min='1';quantity.step='1'}});

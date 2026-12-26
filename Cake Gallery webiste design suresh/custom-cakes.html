@@ -1,0 +1,90 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Custom Cakes | Cake Gallery</title><link rel="icon" href="assets/logo/logo.png"><link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/shop.css"><link rel="stylesheet" href="css/product.css"><link rel="stylesheet" href="css/responsive.css"><link rel="stylesheet" href="css/animations.css"><link rel="stylesheet" href="css/refresh.css"><link rel="stylesheet" href="css/custom-cakes.css"></head><body><div class="announcement">Fresh &amp; Delicious <span>✦</span> Wholesale &amp; Retail Orders Available</div><header class="site-header"><a class="brand" href="index.html"><img src="assets/logo/logo.png" alt="Cake Gallery"></a><button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-label="Toggle navigation">☰</button><nav><a href="index.html">Home</a><a href="about.html">About Us</a><a href="shop.html">Shop</a><div class="nav-dropdown"><a href="categories.html">Categories⌄</a><div class="dropdown-menu"><a href="categories.html">All categories</a><a href="shop.html?category=Birthday%20Cakes">Birthday Cakes</a><a href="shop.html?category=Wedding%20Cakes">Wedding Cakes</a><a href="shop.html?category=Cupcakes">Cupcakes</a></div></div><a href="custom-cakes.html">Custom Cakes</a><a href="wholesale.html">Wholesale</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact</a></nav><div class="header-actions"><form data-header-search><input aria-label="Search cakes" placeholder="Search cakes"><button aria-label="Search">⌕</button></form><a aria-label="Account" href="login.html">♙</a><a aria-label="Wishlist" href="wishlist.html">♡<span id="wishlist-count">0</span></a><a aria-label="Shopping cart" href="cart.html">♧<span id="cart-count">0</span></a></div></header><main class="custom-page studio">
+  <section class="studio-hero">
+    <div class="studio-hero-copy">
+      <p class="custom-kicker">CAKE GALLERY / CUSTOM STUDIO</p>
+      <h1>A cake as unique as <em>your celebration.</em></h1>
+      <p>Choose your flavours, share your inspiration and create a personal cake plan in a few simple steps.</p>
+      <div class="studio-hero-actions"><a class="button" href="#cake-builder">Start designing</a><a class="studio-link" href="gallery.html">Explore gallery →</a></div>
+      <div class="studio-tags"><span>✦ Made to order</span><span>✦ Personal designs</span><span>✦ INR estimates</span></div>
+    </div>
+    <div class="studio-hero-photo"><img src="assets/images/wedding.jpg" alt="Decorated tiered celebration cake"><span>THE CUSTOM COLLECTION</span></div>
+  </section>
+  <section class="studio-occasions" aria-labelledby="occasion-title">
+    <p class="custom-kicker">01 / FIND INSPIRATION</p>
+    <h2 id="occasion-title">What are we celebrating?</h2>
+    <p>Select an occasion to start your design.</p>
+    <div class="studio-occasion-grid">
+      <button type="button" data-occasion="Birthday" aria-pressed="false"><img src="assets/images/birthday.jpg" alt="" loading="lazy"><span>Birthday <b>↗</b></span></button>
+      <button type="button" data-occasion="Wedding" aria-pressed="false"><img src="assets/images/wedding.jpg" alt="" loading="lazy"><span>Wedding <b>↗</b></span></button>
+      <button type="button" data-occasion="Anniversary" aria-pressed="false"><img src="assets/images/anniversary.jpg" alt="" loading="lazy"><span>Anniversary <b>↗</b></span></button>
+    </div>
+  </section>
+  <section class="custom-builder" id="cake-builder">
+    <div class="custom-form-wrap">
+      <p class="custom-kicker">02 / DESIGN YOUR CAKE</p><h2>Tell us your vision</h2>
+      <p>Complete the details below to prepare your cake request.</p>
+      <form class="custom-form" data-custom-builder>
+        <fieldset><legend><b>01</b> Celebration details</legend>
+          <div class="custom-fields">
+            <label>Occasion<select name="occasion" required><option value="">Choose occasion</option><option>Birthday</option><option>Wedding</option><option>Anniversary</option><option>Engagement</option><option>Graduation</option><option>Baby Shower</option><option>Corporate Event</option><option>Other</option></select></label>
+            <label>Delivery date<input type="date" name="date" required></label>
+            <label>Flavour<select name="flavor"><option>Chocolate</option><option>Vanilla</option><option>Strawberry</option><option>Red Velvet</option><option>Black Forest</option><option>White Forest</option><option>Butterscotch</option></select></label>
+            <label>Weight<select name="weight"><option>0.5 KG</option><option selected>1 KG</option><option>1.5 KG</option><option>2 KG</option><option>2.5 KG</option><option>3 KG</option></select></label>
+            <label>Shape<select name="shape"><option>Round</option><option>Heart</option><option>Square</option><option>Rectangle</option></select></label>
+            <label>Number of tiers<input name="tiers" type="number" min="1" max="5" value="1" required></label>
+          </div>
+        </fieldset>
+        <fieldset><legend><b>02</b> Design &amp; inspiration</legend>
+          <div class="custom-fields">
+            <label>Theme<input name="theme" placeholder="Floral, vintage, minimal"></label>
+            <label>Colour palette<input name="color" placeholder="Blush, ivory, gold"></label>
+            <label class="full">Cake message<input name="cakeMessage" maxlength="60" placeholder="Happy birthday!"></label>
+            <label class="full">Describe your design<textarea name="description" required rows="4" placeholder="Tell us about the decorations and design you have in mind"></textarea></label>
+            <label class="full upload-label">Reference image<input name="reference" type="file" accept="image/jpeg,image/png,image/webp"><small>JPG, PNG or WebP, up to 8 MB</small><img data-reference-preview hidden alt="Your reference image preview"></label>
+          </div>
+        </fieldset>
+        <fieldset class="contact-section"><legend><b>03</b> Contact &amp; delivery</legend>
+          <div class="custom-fields">
+            <label class="contact-name">Full name<input name="name" autocomplete="name" required></label>
+            <label class="contact-phone">Phone number<input name="phone" type="tel" autocomplete="tel" required></label>
+            <label class="full">Email address<input name="email" type="email" autocomplete="email" placeholder="you@example.com" required></label>
+            <label>Preferred time<input name="time" type="time"></label>
+            <label class="full">Delivery address<textarea name="address" autocomplete="street-address" required rows="2"></textarea></label>
+            <label class="full">Additional instructions<textarea name="instructions" rows="2"></textarea></label>
+          </div>
+        </fieldset>
+        <button class="button" type="submit">Prepare cake request <span aria-hidden="true">→</span></button>
+        <p class="studio-disclaimer">Demo preview only. Your details and image stay on this page.</p>
+        <div class="request-result" data-request-result role="status" hidden></div>
+      </form>
+    </div>
+    <aside class="custom-summary" aria-label="Live cake summary">
+      <p class="custom-kicker">YOUR CAKE PLAN</p><h3>Design summary</h3>
+      <dl>
+        <div><dt>Occasion</dt><dd data-summary="occasion">Choose occasion</dd></div>
+        <div><dt>Flavour</dt><dd data-summary="flavor">Chocolate</dd></div>
+        <div><dt>Weight</dt><dd data-summary="weight">1 KG</dd></div>
+        <div><dt>Shape</dt><dd data-summary="shape">Round</dd></div>
+        <div><dt>Tiers</dt><dd data-summary="tiers">1</dd></div>
+      </dl>
+      <div class="design-estimate"><small>Estimated starting price</small><strong data-estimate>₹1,500</strong><span>Illustrative price. Final quote depends on the bakery's review.</span></div>
+      <a class="studio-link" href="gallery.html">Browse more inspiration →</a>
+    </aside>
+  </section>
+</main>
+<footer class="site-footer"><div class="footer-brand"><img src="assets/logo/logo.png" alt="Cake Gallery"><p>Fresh &amp; Delicious. Cakes for every celebration, baked with care.</p></div><div><strong>Explore</strong><a href="index.html">Home</a><a href="about.html">About us</a><a href="shop.html">Shop cakes</a><a href="gallery.html">Gallery</a><a href="wholesale.html">Wholesale</a></div><div><strong>Customer care</strong><a href="login.html">My account</a><a href="customer-dashboard.html">Customer dashboard</a><a href="track-order.html">Track order</a><a href="shipping-policy.html">Shipping information</a><a href="refund-policy.html">Returns &amp; questions</a><a href="privacy-policy.html">Privacy</a></div><div><strong>Stay in the loop</strong><p>Get bakery news and seasonal treats.</p><form data-newsletter><label class="sr-only" for="newsletter-email">Email address</label><input id="newsletter-email" type="email" placeholder="Your email" required><button class="button">Subscribe</button></form><p>Phone, address and business hours: please add verified details.</p></div><p class="copyright">© 2026 Cake Gallery. All Rights Reserved.</p></footer><dialog id="quick-view" class="site-dialog"></dialog><dialog id="lightbox" class="site-dialog lightbox"></dialog><script src="js/storage.js"></script><script src="js/products.js"></script><script src="js/cart.js"></script><script src="js/main.js"></script><script src="js/wishlist.js"></script><script src="js/custom-cake.js"></script></body></html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

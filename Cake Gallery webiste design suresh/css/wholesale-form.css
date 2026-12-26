@@ -1,0 +1,60 @@
+/* Wholesale enquiry form */
+#wholesale-form { scroll-margin-top:110px; max-width:850px; }
+#wholesale-form .wholesale-form {
+  display:block;
+  padding:clamp(20px,4vw,42px);
+  border:1px solid #eadbd0;
+  border-top:4px solid #a87835;
+  border-radius:18px;
+  background:#fffdf9;
+  box-shadow:0 14px 40px #55382a14;
+}
+.wholesale-form-heading h2 { margin:6px 0 10px; font-size:clamp(1.8rem,3.5vw,2.8rem); }
+.wholesale-form-heading p { margin:0 0 12px; }
+.wholesale-form fieldset {
+  min-width:0;
+  border:1px solid #eadbd0;
+  border-radius:12px;
+  padding:18px clamp(12px,2.5vw,24px) 22px;
+  margin:25px 0;
+  background:#fff7f0;
+}
+.wholesale-form legend {
+  padding:0 8px;
+  color:#794154;
+  font:600 1.18rem 'Playfair Display',Georgia,serif;
+}
+.wholesale-fields { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px 16px; }
+.wholesale-fields .wide { grid-column:1/-1; }
+.wholesale-fields label { display:grid; gap:7px; color:#402921; font-weight:600; font-size:.9rem; }
+.wholesale-fields label small { font-weight:400; color:#725e57; }
+.wholesale-fields input,.wholesale-fields textarea {
+  box-sizing:border-box;
+  width:100%;
+  min-width:0;
+  border:1px solid #d8c7ba;
+  background:white;
+  border-radius:8px;
+  padding:12px;
+  color:#402921;
+  font:400 1rem/1.5 Poppins,Arial,sans-serif;
+}
+.wholesale-fields input { min-height:46px; }
+.wholesale-fields textarea { resize:vertical; }
+.wholesale-fields input:focus,.wholesale-fields textarea:focus {
+  outline:none;
+  border-color:#87475b;
+  box-shadow:0 0 0 3px #87475b22;
+}
+.wholesale-form > .button { background:#87475b; border-radius:9px; min-height:48px; padding:12px 22px; }
+.wholesale-form > .button:hover { background:#663043; }
+.wholesale-form > .demo-note { margin:14px 0 0; font-size:.8rem; }
+@media(max-width:520px) {
+  .wholesale-fields { gap:12px; }
+  .wholesale-fields input,.wholesale-fields textarea { padding:10px 8px; }
+  .wholesale-form > .button { width:100%; }
+}
+@media(max-width:360px) {
+  .wholesale-fields { grid-template-columns:1fr; }
+}
+

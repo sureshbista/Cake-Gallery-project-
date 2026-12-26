@@ -1,0 +1,67 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Checkout | Cake Gallery</title><link rel="icon" href="assets/logo/logo.png"><link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/shop.css"><link rel="stylesheet" href="css/product.css"><link rel="stylesheet" href="css/responsive.css"><link rel="stylesheet" href="css/animations.css"><link rel="stylesheet" href="css/refresh.css"><link rel="stylesheet" href="css/checkout.css"></head><body><div class="announcement">Fresh &amp; Delicious <span>✦</span> Wholesale &amp; Retail Orders Available</div><header class="site-header"><a class="brand" href="index.html"><img src="assets/logo/logo.png" alt="Cake Gallery"></a><button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-label="Toggle navigation">☰</button><nav><a href="index.html">Home</a><a href="about.html">About Us</a><a href="shop.html">Shop</a><div class="nav-dropdown"><a href="categories.html">Categories⌄</a><div class="dropdown-menu"><a href="categories.html">All categories</a><a href="shop.html?category=Birthday%20Cakes">Birthday Cakes</a><a href="shop.html?category=Wedding%20Cakes">Wedding Cakes</a><a href="shop.html?category=Cupcakes">Cupcakes</a></div></div><a href="custom-cakes.html">Custom Cakes</a><a href="wholesale.html">Wholesale</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact</a></nav><div class="header-actions"><form data-header-search><input aria-label="Search cakes" placeholder="Search cakes"><button aria-label="Search">⌕</button></form><a aria-label="Account" href="login.html">♙</a><a aria-label="Wishlist" href="wishlist.html">♡<span id="wishlist-count">0</span></a><a aria-label="Shopping cart" href="cart.html">♧<span id="cart-count">0</span></a></div></header><main class="checkout-page">
+  <div class="checkout-wrap">
+    <nav class="checkout-steps" aria-label="Order steps">
+      <a href="cart.html">01 · Shopping bag</a><span aria-hidden="true">→</span><strong aria-current="step">02 · Checkout</strong><span aria-hidden="true">→</span><span>03 · Confirmation</span>
+    </nav>
+    <header class="checkout-heading">
+      <p class="checkout-kicker">CAKE GALLERY · ORDER DETAILS</p>
+      <h1>Checkout</h1>
+      <p>Review your cakes and choose your delivery details.</p>
+    </header>
+    <div class="checkout-columns">
+      <form class="checkout-form" data-checkout>
+        <fieldset>
+          <legend><span>01</span> Contact information</legend>
+          <div class="checkout-fields">
+            <label>Full name<input name="name" autocomplete="name" placeholder="Your full name" required></label>
+            <label>Phone number<input name="phone" type="tel" autocomplete="tel" placeholder="Your phone number" required></label>
+            <label class="wide">Email address<input name="email" type="email" autocomplete="email" placeholder="you@example.com" required></label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend><span>02</span> Delivery details</legend>
+          <div class="checkout-fields">
+            <label class="wide">Street address<textarea name="address" autocomplete="street-address" placeholder="Building, street and nearby landmark" rows="3" required></textarea></label>
+            <label>City<input name="city" autocomplete="address-level2" required></label>
+            <label>District<input name="district" required></label>
+            <label class="wide">State / Union Territory<input name="state" autocomplete="address-level1" placeholder="e.g. Maharashtra" required></label>
+            <label>Delivery date<input name="deliveryDate" type="date" required></label>
+            <label>Preferred time<select name="deliveryTime"><option>Any available time</option><option>Morning</option><option>Afternoon</option><option>Evening</option></select></label>
+            <label class="wide">Delivery instructions <small>Optional</small><textarea name="instructions" rows="3" placeholder="Gate code or delivery directions"></textarea></label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend><span>03</span> Demo payment</legend>
+          <p class="checkout-help">Choose a demonstration payment method. No payment will be collected.</p>
+          <div class="checkout-fields">
+            <div class="payment-options">
+  <label><input type="radio" name="payment" value="Cash on Delivery" checked><span><strong>Cash on delivery</strong><small>Pay on delivery in a live store</small></span></label>
+  <label><input type="radio" name="payment" value="UPI"><span><strong>UPI</strong><small>Demo option</small></span></label>
+  <label><input type="radio" name="payment" value="Card"><span><strong>Card</strong><small>Demo option</small></span></label>
+  <label><input type="radio" name="payment" value="Net banking"><span><strong>Net banking</strong><small>Demo option</small></span></label>
+</div>
+          </div>
+        </fieldset>
+        <button class="checkout-submit" type="submit">Place demo order <span aria-hidden="true">→</span></button>
+        <p class="checkout-help">The demo order is saved in this browser only.</p>
+      </form>
+      <aside class="checkout-summary" aria-label="Order summary">
+        <div class="summary-heading"><p class="checkout-kicker">YOUR SHOPPING BAG</p><h2>Order summary</h2></div><div data-order-summary></div>
+        <a class="checkout-edit" href="cart.html">← Edit shopping bag</a>
+      </aside>
+    </div>
+  </div>
+</main><footer class="site-footer"><div class="footer-brand"><img src="assets/logo/logo.png" alt="Cake Gallery"><p>Fresh &amp; Delicious. Cakes for every celebration, baked with care.</p></div><div><strong>Explore</strong><a href="index.html">Home</a><a href="about.html">About us</a><a href="shop.html">Shop cakes</a><a href="gallery.html">Gallery</a><a href="wholesale.html">Wholesale</a></div><div><strong>Customer care</strong><a href="login.html">My account</a><a href="customer-dashboard.html">Customer dashboard</a><a href="track-order.html">Track order</a><a href="shipping-policy.html">Shipping information</a><a href="refund-policy.html">Returns &amp; questions</a><a href="privacy-policy.html">Privacy</a></div><div><strong>Stay in the loop</strong><p>Get bakery news and seasonal treats.</p><form data-newsletter><label class="sr-only" for="newsletter-email">Email address</label><input id="newsletter-email" type="email" placeholder="Your email" required><button class="button">Subscribe</button></form><p>Phone, address and business hours: please add verified details.</p></div><p class="copyright">© 2026 Cake Gallery. All Rights Reserved.</p></footer><dialog id="quick-view" class="site-dialog"></dialog><dialog id="lightbox" class="site-dialog lightbox"></dialog><script src="js/storage.js"></script><script src="js/products.js"></script><script src="js/cart.js"></script><script src="js/main.js"></script><script src="js/wishlist.js"></script><script src="js/checkout.js"></script></body></html>
+
+
+
+
+
+
+
+
+
+
+
+
+
